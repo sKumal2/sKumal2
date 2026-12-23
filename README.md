@@ -2,7 +2,7 @@
 
 **Software Engineer · AI/ML Developer · Computer Science Student**
 
-I'm a Computer Science student at Georgia State University, graduating in December 2028. I build software at the intersection of full-stack development, artificial intelligence, and scalable backend systems.
+I'm a Computer Science student at Georgia State University, graduating in May 2028. I build software at the intersection of full-stack development, artificial intelligence, and scalable backend systems.
 
 I'm particularly interested in developing intelligent applications, optimizing system performance, and taking machine learning models from experimentation to deployment.
 
